@@ -1,33 +1,90 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body {
-    background-color: lightgray;
+    font-family: Arial, sans-serif;
+    background-color: #f0f5ff;
+    color: #333;
+    line-height: 1.6;
 }
 
-h1 {
-    color: darkblue;
-}
-
-p {
-    color: gray;
-}
-
-.highlight {
-    color: red;
-    font-weight: bold;
-}
-
-#main-title {
-    font-size: 32px;
-    color: darkblue;
-}
-
-h2 { 
+header {
+    background-color: #174ea6;
+    color: white;
     text-align: center;
-    font-family: Arial;
-    color: blue !important;
+    padding: 50px 20px;
 }
 
-h1 {
+header h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+nav {
+    background-color: #ffffff;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: #174ea6;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 15px;
+}
+
+section {
+    background-color: white;
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+section h2 {
+    color: #174ea6;
+    margin-bottom: 20px;
+}
+
+#about img {
+    border-radius: 50%;
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border: 4px solid #174ea6;
+    margin-bottom: 15px;
+}
+
+#interests ul {
+    list-style: none;
+}
+
+#interests li {
+    background-color: #e8f0fe;
+    margin: 10px auto;
+    padding: 12px;
+    max-width: 300px;
+    border-radius: 8px;
+}
+
+#contact a {
+    display: inline-block;
+    background-color: #174ea6;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+footer {
+    background-color: #174ea6;
+    color: white;
+    text-align: center;
     padding: 20px;
-    border: 2px solid black;
-    margin: 20px
 }
