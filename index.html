@@ -1,51 +1,54 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sofia Witri - My Portfolio</title>
+    <title>Sofia | Personal Website</title>
     <link rel="stylesheet" href="style.css">
+    <!-- Font modern dari Google Fonts -->
+    <link href="https://googleapis.com" rel="stylesheet">
 </head>
 <body>
 
-    <header>
-        <h1>Sofia Witri</h1>
-        <p>Welcome to My Personal Website</p>
-    </header>
+    <main class="card">
+        <!-- Bagian Profil & Foto -->
+        <header class="profile-header">
+            <img src="IMG_4724.JPG" alt="Sofia's profile photo" class="profile-img">
+            <h1 id="main-title">Welcome to My Website</h1>
+            <p class="highlight">
+                Hello! My name is <strong>Sofia</strong>. I am learning web development.
+            </p>
+        </header>
 
-    <nav>
-        <a href="#about">About</a>
-        <a href="#interests">Interests</a>
-        <a href="#contact">Contact</a>
-    </nav>
+        <hr class="divider">
 
-    <section id="about">
-        <h2>About Me</h2>
-        <img src="./IMG_4724.JPG" alt="My Photo" width="200">
-        <p>Hello! My name is Sofia Witri.</p>
-        <p>I am a student who is learning web development.</p>
-        <p>Welcome to my personal website!</p>
-    </section>
+        <!-- Bagian Minat -->
+        <section class="section">
+            <h2>My Interests</h2>
+            <ul class="interests-list">
+                <li>💻 Programming</li>
+                <li>🚀 Technology</li>
+                <li>🎵 Music</li>
+            </ul>
+        </section>
 
-    <section id="interests">
-        <h2>My Interests</h2>
-        <ul>
-            <li>Programming</li>
-            <li>Technology</li>
-            <li>Music</li>
-        </ul>
-    </section>
+        <!-- Bagian Tautan Favorit -->
+        <section class="section">
+            <h2>My Favorite Website</h2>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn-outline">
+                Visit GitHub ↗
+            </a>
+        </section>
 
-    <section id="contact">
-        <h2>Contact Me</h2>
-        <p>Thank you for visiting my website.</p>
-        <a href="https://github.com">Visit GitHub</a>
-    </section>
-
-    <footer>
-        <p>© 2026 Sofia Witri</p>
-    </footer>
+        <!-- Bagian Kontak -->
+        <section class="section">
+            <h2>Contact Me</h2>
+            <form class="contact-form" onsubmit="event.preventDefault(); alert('Thank you for reaching out!');">
+                <input type="text" placeholder="Your name" required>
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+    </main>
 
 </body>
 </html>
